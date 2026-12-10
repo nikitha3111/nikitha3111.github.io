@@ -4,687 +4,539 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Nikitha B - MCA IT professional portfolio">
 <title>Nikitha B | Professional Portfolio</title>
+<meta name="description" content="Nikitha B - MCA portfolio showcasing technical skills, projects, internship and education.">
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --bg:#080d1b;
-  --card:#111c34;
-  --text:#eef3ff;
-  --muted:#aab6d0;
-  --purple:#8b7cff;
-  --cyan:#58d7ed;
-  --border:rgba(255,255,255,.12);
-}
-
 * {
-  box-sizing:border-box;
-  scroll-behavior:smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-  margin:0;
-  background:
-    radial-gradient(ellipse at 80% 0%,#24265b,transparent 35%),
-    radial-gradient(ellipse at 0% 35%,#102c45,transparent 30%),
-    var(--bg);
-  color:var(--text);
-  font-family:"DM Sans",sans-serif;
-  line-height:1.7;
+    font-family: 'Inter', sans-serif;
+    background: #080d1b;
+    color: #f1f5f9;
+    line-height: 1.7;
 }
 
 a {
-  color:inherit;
-  text-decoration:none;
+    color: inherit;
+    text-decoration: none;
 }
 
-.wrap {
-  width:min(1100px,92%);
-  margin:auto;
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    padding: 20px 0;
+    background: #0d1427;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #26334d;
 }
 
 nav {
-  position:sticky;
-  top:0;
-  z-index:10;
-  background:rgba(8,13,27,.94);
-  backdrop-filter:blur(15px);
-  border-bottom:1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-.navin {
-  min-height:70px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #60a5fa;
 }
 
-.brand {
-  font:800 1.2rem Manrope,sans-serif;
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    flex-wrap: wrap;
 }
 
-.brand span {
-  color:var(--cyan);
-}
-
-.links {
-  display:flex;
-  gap:22px;
-  flex-wrap:wrap;
-}
-
-.links a {
-  color:var(--muted);
-  font-size:.9rem;
-}
-
-.links a:hover {
-  color:white;
+nav a:hover {
+    color: #60a5fa;
 }
 
 .hero {
-  min-height:570px;
-  padding:75px 0;
-  display:grid;
-  grid-template-columns:1.3fr .7fr;
-  align-items:center;
-  gap:45px;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 0;
 }
 
-.eyebrow {
-  color:var(--cyan);
-  font-size:.8rem;
-  font-weight:700;
-  letter-spacing:3px;
-  text-transform:uppercase;
+.hero-content {
+    flex: 1;
 }
 
-h1,h2,h3 {
-  font-family:Manrope,sans-serif;
-  line-height:1.25;
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.2;
+    margin: 15px 0;
 }
 
-h1 {
-  font-size:clamp(2.7rem,6vw,4.5rem);
-  margin:15px 0;
+.hero h1 span {
+    color: #60a5fa;
 }
 
-.gradient {
-  background:linear-gradient(100deg,#fff,#a99dff,#65e0ee);
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
+.hero h3 {
+    color: #a5b4fc;
+    font-size: 21px;
+    margin-bottom: 18px;
 }
 
 .hero p {
-  color:var(--muted);
-  max-width:650px;
-  font-size:1.08rem;
+    color: #cbd5e1;
+    max-width: 650px;
 }
 
-.photo-shell {
-  width:min(310px,75vw);
-  aspect-ratio:1;
-  padding:7px;
-  margin:auto;
-  border-radius:30px;
-  background:linear-gradient(145deg,var(--cyan),var(--purple),#35466c);
-  box-shadow:0 25px 70px #0008;
+.profile-img {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #60a5fa;
+    box-shadow: 0 0 35px #2563eb55;
 }
 
-.photo-shell img {
-  display:block;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center 28%;
-  border-radius:24px;
-}
-
-.actions {
-  display:flex;
-  gap:13px;
-  flex-wrap:wrap;
-  margin-top:25px;
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
 }
 
 .btn {
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  padding:12px 20px;
-  border:1px solid var(--border);
-  border-radius:12px;
-  font-weight:700;
-  transition:.2s;
-}
-
-.btn.primary {
-  background:linear-gradient(110deg,#7668ef,#397fc8);
-  border:0;
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 700;
+    background: #2563eb;
+    color: white;
+    transition: 0.3s;
 }
 
 .btn:hover {
-  transform:translateY(-3px);
-  filter:brightness(1.15);
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #60a5fa;
+    color: #93c5fd;
+}
+
+.btn-outline:hover {
+    background: #1e3a8a;
 }
 
 section {
-  padding:65px 0;
-  scroll-margin-top:75px;
+    padding: 65px 0;
 }
 
-.section-head {
-  margin-bottom:28px;
-}
-
-.section-head h2 {
-  font-size:clamp(1.8rem,4vw,2.5rem);
-  margin:8px 0;
-}
-
-.section-head p {
-  color:var(--muted);
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:18px;
+.section-title {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 35px;
+    color: #60a5fa;
 }
 
 .card {
-  padding:24px;
-  border:1px solid var(--border);
-  border-radius:18px;
-  background:linear-gradient(145deg,#14213d,#0d162a);
-  box-shadow:0 15px 40px #0002;
+    background: #111c32;
+    border: 1px solid #263b5e;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #60a5fa;
+    transform: translateY(-3px);
 }
 
 .card h3 {
-  margin-top:0;
+    color: #93c5fd;
+    margin-bottom: 10px;
 }
 
-.card p,.card li {
-  color:var(--muted);
+.card p, .card li {
+    color: #cbd5e1;
 }
 
-.card ul {
-  padding-left:20px;
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
 }
 
-.tags {
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:15px;
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-.tag {
-  color:#dcd8ff;
-  background:#8274ff20;
-  border:1px solid #8274ff50;
-  padding:5px 10px;
-  border-radius:30px;
-  font-size:.8rem;
+.skill {
+    padding: 10px 16px;
+    background: #172b4d;
+    border: 1px solid #31517d;
+    border-radius: 8px;
+    color: #bfdbfe;
+    font-size: 14px;
 }
 
-.project-link {
-  display:inline-block;
-  margin-top:15px;
-  color:var(--cyan);
-  font-weight:700;
+ul.details {
+    padding-left: 20px;
 }
 
-.meta {
-  color:var(--cyan);
-  font-size:.88rem;
-  font-weight:700;
+.contact-card {
+    text-align: center;
 }
 
-.timeline {
-  display:grid;
-  gap:15px;
-}
-
-.timeline .card {
-  border-left:3px solid var(--purple);
-}
-
-.contact {
-  text-align:center;
-  padding:40px 25px;
-  border:1px solid var(--border);
-  border-radius:24px;
-  background:linear-gradient(120deg,#161c42,#10283a);
-}
-
-.contact p {
-  color:var(--muted);
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 22px;
 }
 
 footer {
-  padding:25px;
-  text-align:center;
-  color:var(--muted);
-  border-top:1px solid var(--border);
+    text-align: center;
+    padding: 25px;
+    background: #0d1427;
+    color: #94a3b8;
+    border-top: 1px solid #26334d;
 }
 
-@media(max-width:760px) {
-  .hero {
-    grid-template-columns:1fr;
-    text-align:center;
-    padding:55px 0;
-  }
+@media (max-width: 700px) {
+    nav {
+        justify-content: center;
+    }
 
-  .photo-shell {
-    grid-row:1;
-    width:220px;
-  }
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
 
-  .hero p {
-    margin:auto;
-  }
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 0;
+    }
 
-  .actions {
-    justify-content:center;
-  }
+    .profile-img {
+        width: 190px;
+        height: 190px;
+    }
 
-  .grid {
-    grid-template-columns:1fr;
-  }
+    .buttons {
+        justify-content: center;
+    }
 
-  .navin {
-    padding:12px 0;
-    align-items:flex-start;
-    flex-direction:column;
-  }
-
-  .links {
-    gap:13px;
-  }
-
-  .links a {
-    font-size:.8rem;
-  }
+    section {
+        padding: 45px 0;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<header>
+<div class="container">
 <nav>
-<div class="wrap navin">
-  <a class="brand" href="#home">NIKITHA<span>.</span></a>
-
-  <div class="links">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-  </div>
-</div>
+    <div class="logo">NIKITHA B.</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
 </nav>
+</div>
+</header>
 
 <main>
 
-<!-- HOME -->
-
-<header class="wrap hero" id="home">
-
-<div>
-  <div class="eyebrow">MCA · Technology · Problem Solving</div>
-
-  <h1>Hi, I'm <span class="gradient">Nikitha B.</span></h1>
-
-  <h2>Aspiring IT Professional</h2>
-
-  <p>
-    I am interested in building practical technology solutions
-    and solving real-world problems. I have a foundation in
-    IT support, networking, software development and cybersecurity.
-    I am enthusiastic about learning new technologies and growing
-    my career in the IT industry.
-  </p>
-
-  <div class="actions">
-    <a class="btn primary"
-       href="NIKITHA_B_Resume_sd.pdf"
-       target="_blank"
-       rel="noopener">
-       Download Resume ↓
-    </a>
-
-    <a class="btn" href="#contact">Contact Me</a>
-  </div>
-</div>
-
-<div class="photo-shell">
-  <img
-    src="254B62A3-47C9-4896-84F8-43A3D96A23EF.jpeg"
-    alt="Nikitha B professional profile photo">
-</div>
-
-</header>
-
-<!-- ABOUT -->
-
-<section id="about">
-<div class="wrap">
-
-  <div class="section-head">
-    <div class="eyebrow">Introduction</div>
-    <h2>About Me</h2>
-  </div>
-
-  <div class="card">
-    <p>
-      I have a background in computer applications and an interest
-      in IT support, software development, cybersecurity, networking
-      and data analytics. I enjoy learning new tools, understanding
-      technical issues and finding effective solutions. I am looking
-      for entry-level opportunities where I can contribute my skills,
-      learn from experienced professionals and grow in my career.
-    </p>
-  </div>
-
-</div>
-</section>
-
-<!-- SKILLS -->
-
-<section id="skills">
-<div class="wrap">
-
-  <div class="section-head">
-    <div class="eyebrow">My capabilities</div>
-    <h2>Technical Skills</h2>
-    <p>Technical knowledge and tools I have worked with.</p>
-  </div>
-
-  <div class="grid">
-
-    <article class="card">
-      <h3>IT Support & Operating Systems</h3>
-      <div class="tags">
-        <span class="tag">Windows 10/11</span>
-        <span class="tag">Basic Linux</span>
-        <span class="tag">Hardware Troubleshooting</span>
-        <span class="tag">Software Troubleshooting</span>
-        <span class="tag">Remote Desktop</span>
-        <span class="tag">TeamViewer</span>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>Networking</h3>
-      <div class="tags">
-        <span class="tag">TCP/IP</span>
-        <span class="tag">DNS</span>
-        <span class="tag">DHCP</span>
-        <span class="tag">IP Addressing</span>
-        <span class="tag">Network Fundamentals</span>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>Programming & Databases</h3>
-      <div class="tags">
-        <span class="tag">Python</span>
-        <span class="tag">Java</span>
-        <span class="tag">SQL</span>
-        <span class="tag">PHP</span>
-        <span class="tag">MySQL</span>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>Tools & Professional Skills</h3>
-      <div class="tags">
-        <span class="tag">MS Word</span>
-        <span class="tag">Excel</span>
-        <span class="tag">Outlook</span>
-        <span class="tag">Basic ServiceNow/Jira</span>
-        <span class="tag">Communication</span>
-        <span class="tag">Problem Solving</span>
-      </div>
-    </article>
-
-  </div>
-</div>
-</section>
-
-<!-- PROJECTS -->
-
-<section id="projects">
-<div class="wrap">
-
-  <div class="section-head">
-    <div class="eyebrow">My work</div>
-    <h2>Projects</h2>
-    <p>Academic and practical projects.</p>
-  </div>
-
-  <div class="grid">
-
-    <article class="card">
-      <h3>🚧 ROADVISION AI</h3>
-      <p>
-        A deep-learning-based road monitoring project focused on
-        pothole detection and road-condition assessment from road
-        images and videos.
-      </p>
-      <div class="tags">
-        <span class="tag">Python</span>
-        <span class="tag">YOLOv8</span>
-        <span class="tag">OpenCV</span>
-        <span class="tag">Flask</span>
-      </div>
-      <span class="project-link">MCA Major Project</span>
-    </article>
-
-    <article class="card">
-      <h3>💻 Cyber Café Management System</h3>
-      <p>
-        A web-based system designed to manage cyber café activities,
-        including admin login, user registration, session tracking
-        and billing.
-      </p>
-      <div class="tags">
-        <span class="tag">PHP</span>
-        <span class="tag">MySQL</span>
-      </div>
-      <a class="project-link"
-         href="https://github.com/nikitha3111"
-         target="_blank" rel="noopener">
-         View GitHub ↗
-      </a>
-    </article>
-
-    <article class="card">
-      <h3>🔐 VPN Proxy Checker</h3>
-      <p>
-        A Python-based project for IP analysis and proxy validation,
-        including testing, debugging and result documentation.
-      </p>
-      <div class="tags">
-        <span class="tag">Python</span>
-        <span class="tag">SQL</span>
-        <span class="tag">APIs</span>
-      </div>
-      <a class="project-link"
-         href="https://github.com/nikitha3111"
-         target="_blank" rel="noopener">
-         View GitHub ↗
-      </a>
-    </article>
-
-  </div>
-</div>
-</section>
-
-<!-- INTERNSHIP -->
-
-<section id="experience">
-<div class="wrap">
-
-  <div class="section-head">
-    <div class="eyebrow">Professional learning</div>
-    <h2>Internship & Certifications</h2>
-  </div>
-
-  <div class="timeline">
-
-    <article class="card">
-      <div class="meta">Virtual Internship · Future Intern</div>
-      <h3>Cybersecurity Intern</h3>
-      <ul>
-        <li>Worked on security-event monitoring and basic log analysis.</li>
-        <li>Practised documenting incidents and troubleshooting security-related issues.</li>
-        <li>Developed understanding of networking fundamentals, system monitoring and security best practices.</li>
-      </ul>
-    </article>
-
-    <article class="card">
-      <h3>Certifications</h3>
-      <ul>
-        <li>Deloitte Data Analytics Job Simulation — Forage</li>
-        <li>Deloitte Cybersecurity Job Simulation — Forage</li>
-      </ul>
-    </article>
-
-  </div>
-</div>
-</section>
-
-<!-- EDUCATION -->
-
-<section id="education">
-<div class="wrap">
-
-  <div class="section-head">
-    <div class="eyebrow">Academic background</div>
-    <h2>Education</h2>
-  </div>
-
-  <div class="grid">
-
-    <article class="card">
-      <div class="meta">SGPA: 8.9</div>
-      <h3>Master of Computer Applications (MCA)</h3>
-    </article>
-
-    <article class="card">
-      <div class="meta">2025 · CGPA: 9.0/10</div>
-      <h3>Bachelor of Computer Applications (BCA)</h3>
-      <p>Shree Medha Degree College</p>
-    </article>
-
-    <article class="card">
-      <div class="meta">2022 · 77.3%</div>
-      <h3>PUC</h3>
-      <p>Sri Chaitanya PU College, Ballari</p>
-    </article>
-
-    <article class="card">
-      <div class="meta">2020 · 80%</div>
-      <h3>SSLC</h3>
-      <p>St. Philomena's School</p>
-    </article>
-
-  </div>
-</div>
-</section>
-
-<!-- ACHIEVEMENTS -->
-
-<section id="more">
-<div class="wrap">
-
-  <div class="grid">
-
-    <article class="card">
-      <h3>Achievements & Activities</h3>
-      <ul>
-        <li>Participated in a state-level hackathon at BITM.</li>
-        <li>Served as Event Coordinator at Shree Medha Degree College.</li>
-      </ul>
-    </article>
-
-    <article class="card">
-      <h3>Languages</h3>
-      <p>English · Kannada · Hindi · Urdu · Telugu</p>
-
-      <h3>Location</h3>
-      <p>Ballari, Karnataka, India</p>
-    </article>
-
-  </div>
-</div>
-</section>
-
-<!-- CONTACT -->
-
-<section id="contact">
-<div class="wrap">
-
-  <div class="contact">
-
-    <div class="eyebrow">Let's connect</div>
-
-    <h2>Open to New Opportunities</h2>
-
-    <p>
-      Interested in entry-level opportunities in IT Support,
-      Service Desk, Software Development, Cybersecurity,
-      Data Analytics, Networking and related technical roles.
-    </p>
-
-    <div class="actions" style="justify-content:center">
-
-      <a class="btn primary"
-         href="https://mail.google.com/mail/?view=cm&fs=1&to=Nikitha.niki8105@gmail.com"
-         target="_blank" rel="noopener">
-         Gmail ✉
-      </a>
-
-      <a class="btn"
-         href="https://www.linkedin.com/in/nikitha-b-863b28371/"
-         target="_blank" rel="noopener">
-         LinkedIn ↗
-      </a>
-
-      <a class="btn"
-         href="https://github.com/nikitha3111"
-         target="_blank" rel="noopener">
-         GitHub ↗
-      </a>
-
+<div class="container">
+<section class="hero">
+    <div class="hero-content">
+        <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Nikitha B</span></h1>
+        <h3>Master of Computer Applications (MCA)</h3>
+        <p>
+            I am passionate about technology, software development
+            and problem-solving. I have an interest in IT support,
+            cybersecurity, programming and data analytics.
+            I am eager to learn new technologies and contribute
+            to a professional team.
+        </p>
+
+        <div class="buttons">
+            <a class="btn" href="NIKITHA_B_Resume_sd.pdf"
+               target="_blank" rel="noopener">
+               View Resume
+            </a>
+
+            <a class="btn btn-outline"
+               href="#contact">Contact Me</a>
+        </div>
     </div>
 
-    <p style="margin-top:20px">
-      Nikitha.niki8105@gmail.com
-    </p>
+    <div>
+        <img
+          class="profile-img"
+          src="254B62A3-47C9-4896-84F8-43A3D96A23EF.png"
+          alt="Nikitha B profile photo">
+    </div>
+</section>
+</div>
 
-  </div>
+<section id="about">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+<div class="card">
+    <p>
+        I am an MCA student with a strong interest in information
+        technology and computer applications. I have foundational
+        knowledge of programming, networking, troubleshooting,
+        cybersecurity and database management.
+        I enjoy learning, exploring new technologies and developing
+        practical solutions. I am looking for opportunities to
+        improve my technical knowledge and grow professionally.
+    </p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="card">
+<h3>IT Support and Networking</h3>
+<div class="skills">
+<span class="skill">Windows 10/11</span>
+<span class="skill">Basic Linux</span>
+<span class="skill">Hardware Troubleshooting</span>
+<span class="skill">Software Troubleshooting</span>
+<span class="skill">TCP/IP</span>
+<span class="skill">DNS</span>
+<span class="skill">DHCP</span>
+<span class="skill">IP Addressing</span>
+<span class="skill">Remote Desktop</span>
+<span class="skill">TeamViewer</span>
+</div>
+</div>
+
+<div class="card">
+<h3>Programming and Database</h3>
+<div class="skills">
+<span class="skill">Python</span>
+<span class="skill">Java</span>
+<span class="skill">SQL</span>
+<span class="skill">PHP</span>
+<span class="skill">MySQL</span>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+</div>
+</div>
+
+<div class="card">
+<h3>Tools and Applications</h3>
+<div class="skills">
+<span class="skill">MS Word</span>
+<span class="skill">MS Excel</span>
+<span class="skill">MS Outlook</span>
+<span class="skill">ServiceNow - Basic</span>
+<span class="skill">Jira - Basic</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="section-title">Projects</h2>
+
+<div class="card">
+<h3>ROADVISION AI</h3>
+<p><strong>Deep Learning-Based Framework for Real-Time Pothole Detection and Road Condition Assessment</strong></p>
+<p>
+Technologies: Python, YOLOv8, OpenCV and Flask.
+</p>
+<p>
+A computer vision project focused on detecting potholes
+from road images and videos and assessing road conditions.
+</p>
+</div>
+
+<div class="card">
+<h3>Cyber Café Management System</h3>
+<p>Technologies: PHP and MySQL.</p>
+<ul class="details">
+<li>Admin login and user registration.</li>
+<li>Session tracking and billing management.</li>
+<li>Database-based record management.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>VPN Proxy Checker</h3>
+<p>Technologies: Python, SQL and APIs.</p>
+<ul class="details">
+<li>IP analysis and proxy testing.</li>
+<li>Validation and debugging.</li>
+<li>Documentation of testing results.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="internship">
+<div class="container">
+<h2 class="section-title">Internship Experience</h2>
+<div class="card">
+<h3>Cybersecurity Intern - Future Intern</h3>
+<p><strong>Virtual Internship</strong></p>
+<ul class="details">
+<li>Monitored and analysed security events.</li>
+<li>Performed basic log analysis.</li>
+<li>Learned about security incident handling.</li>
+<li>Documented incidents and troubleshooting activities.</li>
+<li>Gained knowledge of networking and security best practices.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+<h2 class="section-title">Education</h2>
+
+<div class="card">
+<h3>Master of Computer Applications (MCA)</h3>
+<p>SGPA: 8.9</p>
+</div>
+
+<div class="card">
+<h3>Bachelor of Computer Applications (BCA)</h3>
+<p>Shree Medha Degree College | 2025</p>
+<p>CGPA: 9.0/10</p>
+</div>
+
+<div class="card">
+<h3>Pre-University Course (PUC)</h3>
+<p>Sri Chaitanya PU College, Ballari | 2022</p>
+<p>Percentage: 77.3%</p>
+</div>
+
+<div class="card">
+<h3>SSLC</h3>
+<p>St. Philomena's School | 2020</p>
+<p>Percentage: 80%</p>
+</div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="container">
+<h2 class="section-title">Certifications</h2>
+<div class="grid">
+    <div class="card">
+        <h3>Deloitte Data Analytics</h3>
+        <p>Job Simulation - Forage</p>
+    </div>
+    <div class="card">
+        <h3>Deloitte Cybersecurity</h3>
+        <p>Job Simulation - Forage</p>
+    </div>
+</div>
+</div>
+</section>
+
+<section id="achievements">
+<div class="container">
+<h2 class="section-title">Achievements</h2>
+<div class="card">
+<ul class="details">
+<li>Participated in a State-Level Hackathon at BITM.</li>
+<li>Worked as an Event Coordinator at Shree Medha Degree College.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="languages">
+<div class="container">
+<h2 class="section-title">Languages</h2>
+<div class="card">
+<div class="skills">
+<span class="skill">English</span>
+<span class="skill">Kannada</span>
+<span class="skill">Hindi</span>
+<span class="skill">Urdu</span>
+<span class="skill">Telugu</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2 class="section-title">Contact Me</h2>
+
+<div class="card contact-card">
+<h3>Let's Connect!</h3>
+<p>I am open to entry-level opportunities and professional connections.</p>
+
+<p><strong>Email:</strong> Nikitha.niki8105@gmail.com</p>
+<p><strong>Location:</strong> Ballari, Karnataka, India</p>
+
+<div class="contact-links">
+<a class="btn"
+href="mailto:Nikitha.niki8105@gmail.com">
+Email Me
+</a>
+
+<a class="btn btn-outline"
+href="https://www.linkedin.com/in/nikitha-b-863b28371/"
+target="_blank" rel="noopener">
+LinkedIn
+</a>
+
+<a class="btn btn-outline"
+href="https://github.com/nikitha3111"
+target="_blank" rel="noopener">
+GitHub
+</a>
+</div>
+</div>
 </div>
 </section>
 
 </main>
 
 <footer>
-© <span id="year"></span> Nikitha B · Professional Portfolio
+<p>© 2026 Nikitha B. All Rights Reserved.</p>
+<p>Designed with passion and dedication.</p>
 </footer>
-
-<script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-</script>
 
 </body>
 </html>
